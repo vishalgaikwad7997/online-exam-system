@@ -1,0 +1,922 @@
+[
+ {
+  "model": "exam.subject",
+  "pk": 1,
+  "fields": {
+   "name": "Python"
+  }
+ },
+ {
+  "model": "exam.subject",
+  "pk": 3,
+  "fields": {
+   "name": "Java"
+  }
+ },
+ {
+  "model": "exam.subject",
+  "pk": 4,
+  "fields": {
+   "name": "C++"
+  }
+ },
+ {
+  "model": "exam.subject",
+  "pk": 5,
+  "fields": {
+   "name": "Software Testing"
+  }
+ },
+ {
+  "model": "exam.subject",
+  "pk": 6,
+  "fields": {
+   "name": "Data Structure"
+  }
+ },
+ {
+  "model": "exam.subject",
+  "pk": 7,
+  "fields": {
+   "name": "JavaScript"
+  }
+ },
+ {
+  "model": "exam.subject",
+  "pk": 12,
+  "fields": {
+   "name": "Mathematics"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 4,
+  "fields": {
+   "subject": 1,
+   "question": "Which keyword is used to define a function in Python?",
+   "option1": "func",
+   "option2": "define",
+   "option3": "def",
+   "option4": "function",
+   "correct_answer": "def"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 5,
+  "fields": {
+   "subject": 1,
+   "question": "What is the correct file extension for Python files?",
+   "option1": "pyth",
+   "option2": "pt",
+   "option3": "pyt",
+   "option4": "py",
+   "correct_answer": "py"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 6,
+  "fields": {
+   "subject": 1,
+   "question": "Which data type is used to store text in Python?",
+   "option1": "int",
+   "option2": "float",
+   "option3": "str",
+   "option4": "bool",
+   "correct_answer": "str"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 7,
+  "fields": {
+   "subject": 1,
+   "question": "How do you start a comment in Python?",
+   "option1": "//",
+   "option2": "<!--",
+   "option3": "#",
+   "option4": "/*",
+   "correct_answer": "#"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 8,
+  "fields": {
+   "subject": 1,
+   "question": "Which function is used to display output in Python?",
+   "option1": "print()",
+   "option2": "output()",
+   "option3": "echo()",
+   "option4": "display()",
+   "correct_answer": "print()"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 9,
+  "fields": {
+   "subject": 1,
+   "question": "Which operator is used for exponentiation?",
+   "option1": "^",
+   "option2": "**",
+   "option3": "%",
+   "option4": "//",
+   "correct_answer": "**"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 10,
+  "fields": {
+   "subject": 1,
+   "question": "Which of the following is a mutable data type?",
+   "option1": "tuple",
+   "option2": "string",
+   "option3": "list",
+   "option4": "int",
+   "correct_answer": "list"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 11,
+  "fields": {
+   "subject": 1,
+   "question": "How do you create a list in Python?",
+   "option1": "{}",
+   "option2": "()",
+   "option3": "[]",
+   "option4": "<>",
+   "correct_answer": "[]"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 12,
+  "fields": {
+   "subject": 1,
+   "question": "What does len() function do?",
+   "option1": "Finds type",
+   "option2": "Finds length",
+   "option3": "Converts value",
+   "option4": "Deletes data",
+   "correct_answer": "Finds length"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 13,
+  "fields": {
+   "subject": 1,
+   "question": "Which keyword is used for conditional statements?",
+   "option1": "if",
+   "option2": "when",
+   "option3": "switch",
+   "option4": "case",
+   "correct_answer": "if"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 14,
+  "fields": {
+   "subject": 1,
+   "question": "Which block executes regardless of exception?",
+   "option1": "try",
+   "option2": "except",
+   "option3": "finally",
+   "option4": "raise",
+   "correct_answer": "finally"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 15,
+  "fields": {
+   "subject": 1,
+   "question": "Which loop is used to iterate over a sequence?",
+   "option1": "while",
+   "option2": "for",
+   "option3": "do-while",
+   "option4": "repeat",
+   "correct_answer": "for"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 16,
+  "fields": {
+   "subject": 1,
+   "question": "Which keyword is used to define anonymous functions?",
+   "option1": "anon",
+   "option2": "def",
+   "option3": "func",
+   "option4": "lambda",
+   "correct_answer": "lambda"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 17,
+  "fields": {
+   "subject": 1,
+   "question": "What does None represent?",
+   "option1": "No value",
+   "option2": "Zero",
+   "option3": "Empty string",
+   "option4": "False",
+   "correct_answer": "No value"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 18,
+  "fields": {
+   "subject": 1,
+   "question": "Which keyword is used to create an iterator?",
+   "option1": "iter",
+   "option2": "next",
+   "option3": "yield",
+   "option4": "return",
+   "correct_answer": "yield"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 19,
+  "fields": {
+   "subject": 1,
+   "question": "Which library is used for data analysis?",
+   "option1": "numpy",
+   "option2": "pandas",
+   "option3": "matplotlib",
+   "option4": "seaborn",
+   "correct_answer": "pandas"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 20,
+  "fields": {
+   "subject": 1,
+   "question": "Which Python feature allows reuse of code?",
+   "option1": "Loop",
+   "option2": "Function",
+   "option3": "Condition",
+   "option4": "Variable",
+   "correct_answer": "Function"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 21,
+  "fields": {
+   "subject": 1,
+   "question": "Which of the following is a valid variable name?",
+   "option1": "1name",
+   "option2": "my-name",
+   "option3": "my name",
+   "option4": "my_name",
+   "correct_answer": "my_name"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 22,
+  "fields": {
+   "subject": 1,
+   "question": "Which function sorts a list?",
+   "option1": "arrange()",
+   "option2": "sort()",
+   "option3": "sequence()",
+   "option4": "order()",
+   "correct_answer": "sort()"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 23,
+  "fields": {
+   "subject": 1,
+   "question": "Which data type does not allow duplicates?",
+   "option1": "list",
+   "option2": "tuple",
+   "option3": "set",
+   "option4": "dictionary",
+   "correct_answer": "set"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 24,
+  "fields": {
+   "subject": 3,
+   "question": "Java is a",
+   "option1": "Procedure-oriented language",
+   "option2": "Object-oriented language",
+   "option3": "Assembly language",
+   "option4": "Machine language",
+   "correct_answer": "Object-oriented language"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 25,
+  "fields": {
+   "subject": 3,
+   "question": "Which of these is not a Java feature?",
+   "option1": "Object-oriented",
+   "option2": "Use of pointers",
+   "option3": "Portable",
+   "option4": "Secure",
+   "correct_answer": "Use of pointers"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 26,
+  "fields": {
+   "subject": 3,
+   "question": "Java source code is compiled into",
+   "option1": "Object code",
+   "option2": "Machine code",
+   "option3": "Bytecode",
+   "option4": "Assembly code",
+   "correct_answer": "Bytecode"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 27,
+  "fields": {
+   "subject": 3,
+   "question": "Which method is the entry point of a Java program?",
+   "option1": "start()",
+   "option2": "run()",
+   "option3": "init()",
+   "option4": "main()",
+   "correct_answer": "main()"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 28,
+  "fields": {
+   "subject": 3,
+   "question": "Which method is the entry point of a Java program?",
+   "option1": "start()",
+   "option2": "main()",
+   "option3": "run()",
+   "option4": "init()",
+   "correct_answer": "main()"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 29,
+  "fields": {
+   "subject": 3,
+   "question": "Which data type is used to store true/false values?",
+   "option1": "int",
+   "option2": "char",
+   "option3": "boolean",
+   "option4": "float",
+   "correct_answer": "boolean"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 30,
+  "fields": {
+   "subject": 3,
+   "question": "Size of int data type in Java is",
+   "option1": "8 bits",
+   "option2": "16 bits",
+   "option3": "32 bits",
+   "option4": "64 bits",
+   "correct_answer": "32 bits"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 31,
+  "fields": {
+   "subject": 3,
+   "question": "Which keyword is used to create an object?",
+   "option1": "class",
+   "option2": "object",
+   "option3": "create",
+   "option4": "new",
+   "correct_answer": "new"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 32,
+  "fields": {
+   "subject": 3,
+   "question": "Which of these is not a primitive data type?",
+   "option1": "String",
+   "option2": "int",
+   "option3": "float",
+   "option4": "char",
+   "correct_answer": "String"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 33,
+  "fields": {
+   "subject": 3,
+   "question": "Which loop executes at least once?",
+   "option1": "foreach",
+   "option2": "do-while",
+   "option3": "while",
+   "option4": "for",
+   "correct_answer": "do-while"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 34,
+  "fields": {
+   "subject": 4,
+   "question": "Who developed C++?",
+   "option1": "James Gosling",
+   "option2": "Bjarne Stroustrup",
+   "option3": "Dennis Ritchie",
+   "option4": "Guido van Rossum",
+   "correct_answer": "Bjarne Stroustrup"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 35,
+  "fields": {
+   "subject": 4,
+   "question": "C++ is an extension of which language?",
+   "option1": "Java",
+   "option2": "Python",
+   "option3": "C",
+   "option4": "Pascal",
+   "correct_answer": "C"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 36,
+  "fields": {
+   "subject": 4,
+   "question": "Which symbol is used to end a statement in C++?",
+   "option1": ".",
+   "option2": ";",
+   "option3": ":",
+   "option4": ",",
+   "correct_answer": ";"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 37,
+  "fields": {
+   "subject": 4,
+   "question": "Which of the following is a valid C++ data type?",
+   "option1": "integer",
+   "option2": "real",
+   "option3": "float",
+   "option4": "number",
+   "correct_answer": "float"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 38,
+  "fields": {
+   "subject": 4,
+   "question": "Which keyword is used to define a constant in C++?",
+   "option1": "constant",
+   "option2": "const",
+   "option3": "define",
+   "option4": "fixed",
+   "correct_answer": "const"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 39,
+  "fields": {
+   "subject": 4,
+   "question": "Which operator is used for scope resolution?",
+   "option1": ":",
+   "option2": "::",
+   "option3": ".",
+   "option4": "->",
+   "correct_answer": "::"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 40,
+  "fields": {
+   "subject": 4,
+   "question": "Which header file is required for input/output in C++?",
+   "option1": "stdio.h",
+   "option2": "conio.h",
+   "option3": "math.h",
+   "option4": "iostream",
+   "correct_answer": "iostream"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 41,
+  "fields": {
+   "subject": 4,
+   "question": "Which function is the entry point of a C++ program?",
+   "option1": "main()",
+   "option2": "start()",
+   "option3": "program()",
+   "option4": "init()",
+   "correct_answer": "main()"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 42,
+  "fields": {
+   "subject": 4,
+   "question": "Which operator is used for dynamic memory allocation?",
+   "option1": "malloc",
+   "option2": "alloc",
+   "option3": "new",
+   "option4": "create",
+   "correct_answer": "new"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 43,
+  "fields": {
+   "subject": 4,
+   "question": "Which operator is used to release dynamic memory?",
+   "option1": "delete",
+   "option2": "free",
+   "option3": "remove",
+   "option4": "clear",
+   "correct_answer": "delete"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 44,
+  "fields": {
+   "subject": 5,
+   "question": "What is Software Testing?",
+   "option1": "Writing code",
+   "option2": "Executing software to find defects",
+   "option3": "Designing database",
+   "option4": "Installing software",
+   "correct_answer": "Executing software to find defects"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 45,
+  "fields": {
+   "subject": 5,
+   "question": "What is the main objective of testing?",
+   "option1": "To prove software is error-free",
+   "option2": "To find defects",
+   "option3": "To delay project",
+   "option4": "To increase cost",
+   "correct_answer": "To find defects"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 46,
+  "fields": {
+   "subject": 5,
+   "question": "Which of the following is a type of testing?",
+   "option1": "Unit Testing",
+   "option2": "Coding",
+   "option3": "Debugging",
+   "option4": "Compiling",
+   "correct_answer": "Unit Testing"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 47,
+  "fields": {
+   "subject": 5,
+   "question": "Who performs Unit Testing?",
+   "option1": "Tester",
+   "option2": "Customer",
+   "option3": "Developer",
+   "option4": "Manager",
+   "correct_answer": "Developer"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 48,
+  "fields": {
+   "subject": 5,
+   "question": "Black Box Testing is also known as:",
+   "option1": "Structural Testing",
+   "option2": "Functional Testing",
+   "option3": "Alpha Testing",
+   "option4": "Behavioral Testing",
+   "correct_answer": "Functional Testing"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 49,
+  "fields": {
+   "subject": 5,
+   "question": "Which testing is done without code knowledge?",
+   "option1": "White Box Testing",
+   "option2": "Black Box Testing",
+   "option3": "Unit Testing",
+   "option4": "Path Testing",
+   "correct_answer": "Black Box Testing"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 50,
+  "fields": {
+   "subject": 5,
+   "question": "Which document contains test cases?",
+   "option1": "Test Plan",
+   "option2": "Requirement Document",
+   "option3": "Design Document",
+   "option4": "Test Case Document",
+   "correct_answer": "Test Case Document"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 51,
+  "fields": {
+   "subject": 5,
+   "question": "What is Regression Testing?",
+   "option1": "Testing new features only",
+   "option2": "Testing hardware",
+   "option3": "Re-testing after bug fix",
+   "option4": "Performance Testing Correct answer: Option2",
+   "correct_answer": "Re-testing after bug fix"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 52,
+  "fields": {
+   "subject": 5,
+   "question": "Smoke Testing is also known as:",
+   "option1": "Build Verification Testing",
+   "option2": "Load Testing",
+   "option3": "Stress Testing",
+   "option4": "Security Testing",
+   "correct_answer": "Build Verification Testing"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 53,
+  "fields": {
+   "subject": 5,
+   "question": "Which testing checks system performance under load?",
+   "option1": "Unit Testing",
+   "option2": "Integration Testing",
+   "option3": "Alpha Testing",
+   "option4": "Load Testing",
+   "correct_answer": "Load Testing"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 54,
+  "fields": {
+   "subject": 6,
+   "question": "Which data structure follows FIFO",
+   "option1": "Stack",
+   "option2": "Queue",
+   "option3": "Tree",
+   "option4": "Graph",
+   "correct_answer": "Queue"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 55,
+  "fields": {
+   "subject": 6,
+   "question": "Which data structure follows LIFO?",
+   "option1": "Queue",
+   "option2": "Linked List",
+   "option3": "Stack",
+   "option4": "Tree",
+   "correct_answer": "Stack"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 56,
+  "fields": {
+   "subject": 6,
+   "question": "What is the time complexity of binary search?",
+   "option1": "O(n)",
+   "option2": "O(log n)",
+   "option3": "O(n\u00b2)",
+   "option4": "O(1)",
+   "correct_answer": "O(log n)"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 57,
+  "fields": {
+   "subject": 6,
+   "question": "Which data structure uses nodes and pointers?",
+   "option1": "Linked List",
+   "option2": "Array",
+   "option3": "Stack",
+   "option4": "Queue",
+   "correct_answer": "Linked List"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 58,
+  "fields": {
+   "subject": 6,
+   "question": "Which traversal uses Root-Left-Right?",
+   "option1": "Inorder",
+   "option2": "Postorder",
+   "option3": "Preorder",
+   "option4": "Level order",
+   "correct_answer": "Preorder"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 59,
+  "fields": {
+   "subject": 6,
+   "question": "Which traversal uses Left-Root-Right?",
+   "option1": "Inorder",
+   "option2": "Preorder",
+   "option3": "Postorder",
+   "option4": "Level order",
+   "correct_answer": "Inorder"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 60,
+  "fields": {
+   "subject": 6,
+   "question": "The worst-case time complexity of quicksort is?",
+   "option1": "O(n log n)",
+   "option2": "O(n)",
+   "option3": "O(log n)",
+   "option4": "O(n\u00b2)",
+   "correct_answer": "O(n\u00b2)"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 61,
+  "fields": {
+   "subject": 6,
+   "question": "Which data structure is used in recursion?",
+   "option1": "Queue",
+   "option2": "Tree",
+   "option3": "Stack",
+   "option4": "Graph",
+   "correct_answer": "Stack"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 62,
+  "fields": {
+   "subject": 6,
+   "question": "Which sorting algorithm is stable?",
+   "option1": "Quick sort",
+   "option2": "Merge sort",
+   "option3": "Heap sort",
+   "option4": "Selection sort",
+   "correct_answer": "Merge sort"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 63,
+  "fields": {
+   "subject": 6,
+   "question": "What is the maximum number of children in a binary tree node?",
+   "option1": "1",
+   "option2": "2",
+   "option3": "3",
+   "option4": "Unlimited",
+   "correct_answer": "2"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 64,
+  "fields": {
+   "subject": 7,
+   "question": "Which company developed JavaScript?",
+   "option1": "Microsoft",
+   "option2": "Netscape",
+   "option3": "Google",
+   "option4": "Oracle",
+   "correct_answer": "Netscape"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 65,
+  "fields": {
+   "subject": 7,
+   "question": "Which keyword is used to declare a variable in JavaScript (ES6)?",
+   "option1": "var",
+   "option2": "let",
+   "option3": "const",
+   "option4": "Both let and const",
+   "correct_answer": "Both let and const"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 72,
+  "fields": {
+   "subject": 7,
+   "question": "Which method is used to write content to the browser console?",
+   "option1": "console.write()",
+   "option2": "document.log()",
+   "option3": "console.log()",
+   "option4": "print.console()",
+   "correct_answer": "console.log()"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 73,
+  "fields": {
+   "subject": 7,
+   "question": "What will typeof null return in JavaScript?",
+   "option1": "null",
+   "option2": "object",
+   "option3": "undefined",
+   "option4": "number",
+   "correct_answer": "object"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 74,
+  "fields": {
+   "subject": 7,
+   "question": "Which symbol is used for strict equality comparison in JavaScript?",
+   "option1": "==",
+   "option2": "=",
+   "option3": "===",
+   "option4": "!=",
+   "correct_answer": "==="
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 75,
+  "fields": {
+   "subject": 12,
+   "question": "What is 7\u00d78?",
+   "option1": "54",
+   "option2": "56",
+   "option3": "64",
+   "option4": "48",
+   "correct_answer": "56"
+  }
+ },
+ {
+  "model": "exam.question",
+  "pk": 76,
+  "fields": {
+   "subject": 12,
+   "question": "What is the square root of 81?",
+   "option1": "6",
+   "option2": "7",
+   "option3": "8",
+   "option4": "9",
+   "correct_answer": "9"
+  }
+ }
+]
